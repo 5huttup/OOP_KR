@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.sourceproject.gui.ClientMastersController"
+            prefWidth="520"
+            prefHeight="400"
+            style="-fx-background-color: #f4f4f4; -fx-padding: 20;">
+
+    <top>
+        <Label text="Список мастеров"
+               style="-fx-font-size: 20px; -fx-padding: 10;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <ListView fx:id="mastersList" />
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="closeBtn" text="Закрыть" minWidth="150"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

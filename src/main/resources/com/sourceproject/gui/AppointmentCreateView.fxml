@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.sourceproject.gui.AppointmentCreateController"
+      spacing="12"
+      alignment="TOP_CENTER"
+      style="-fx-padding: 20; -fx-background-color: #f4f4f4;"
+      prefWidth="500">
+
+    <Label text="Создание записи" style="-fx-font-size: 22px;"/>
+
+    <ComboBox fx:id="masterBox" promptText="Выберите мастера" minWidth="300"/>
+    <ComboBox fx:id="serviceBox" promptText="Выберите услугу" minWidth="300"/>
+    <DatePicker fx:id="datePicker" promptText="Выберите дату"/>
+
+    <Button text="Показать свободные слоты" fx:id="loadSlotsBtn" minWidth="250"/>
+
+    <Label text="Свободное время:" style="-fx-font-size: 16px;"/>
+
+    <ListView fx:id="slotsList" prefHeight="200" minWidth="300"/>
+
+    <Button text="Закрыть" fx:id="closeBtn" minWidth="200"/>
+
+</VBox>

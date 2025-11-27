@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.sourceproject.gui.ClientAppointmentsController"
+            prefWidth="550"
+            prefHeight="400"
+            style="-fx-background-color: #f4f4f4; -fx-padding: 20;">
+
+    <top>
+        <Label text="Мои записи"
+               style="-fx-font-size: 20px; -fx-padding: 10;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="searchField" promptText="Поиск по имени клиента, мастеру, услуге" prefWidth="300"/>
+                <DatePicker fx:id="fromDatePicker" promptText="С"/>
+                <Label text="по"/>
+                <DatePicker fx:id="toDatePicker" promptText="По"/>
+                <Button fx:id="searchBtn" text="🔍 Найти" minWidth="80"/>
+                <Button fx:id="clearBtn" text="Очистить" minWidth="80"/>
+            </HBox>
+            <ListView fx:id="appointmentsList" prefHeight="300"/>
+        </VBox>
+    </center>
+
+
+    <bottom>
+        <HBox alignment="CENTER" style="-fx-padding: 10;">
+            <Button fx:id="closeBtn" text="Закрыть" minWidth="150"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.sourceproject.gui.ClientController"
+      spacing="10"
+      alignment="TOP_CENTER"
+      style="-fx-background-color: #f4f4f4; -fx-padding: 20;">
+
+    <Label text="Меню клиента" style="-fx-font-size: 20px;"/>
+
+    <Button text="Список мастеров" fx:id="mastersBtn" maxWidth="200"/>
+    <Button text="Список услуг" fx:id="servicesBtn" maxWidth="200"/>
+    <Button text="Записаться к мастеру" fx:id="bookBtn" maxWidth="200"/>
+    <Button text="Мои записи" fx:id="myAppointmentsBtn" maxWidth="200"/>
+    <Button text="Выход" fx:id="logoutBtn" maxWidth="200"/>
+
+</VBox>
+

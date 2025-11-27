@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.sourceproject.gui.AdminController"
+      alignment="TOP_CENTER"
+      spacing="10"
+      style="-fx-background-color: #f4f4f4; -fx-padding: 20;">
+
+    <Label text="Панель администратора" style="-fx-font-size: 20px;"/>
+
+    <Button fx:id="usersBtn" text="Пользователи" maxWidth="250"/>
+    <Button fx:id="mastersBtn" text="Мастера" maxWidth="250"/>
+    <Button fx:id="servicesBtn" text="Услуги" maxWidth="250"/>
+    <Button fx:id="addMasterBtn" text="Добавить мастера" maxWidth="250"/>
+    <Button fx:id="addServiceBtn" text="Добавить услугу" maxWidth="250"/>
+    <Button fx:id="assignBtn" text="Назначить услугу мастеру" maxWidth="250"/>
+    <Button fx:id="appointBtn" text="Все записи" maxWidth="250"/>
+
+    <Button fx:id="logoutBtn" text="Выход" maxWidth="250"/>
+
+</VBox>
+
