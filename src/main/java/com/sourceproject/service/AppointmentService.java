@@ -52,26 +52,6 @@ public class AppointmentService implements Serializable {
                 .collect(Collectors.toList());
     }
 
-    public List<Appointment> searchAppointments(String keyword) {
-        return appointments.stream()
-                .filter(apt -> apt.getClientName().toLowerCase().contains(keyword.toLowerCase()) ||
-                        apt.getMasterName().toLowerCase().contains(keyword.toLowerCase()) ||
-                        apt.getServiceName().toLowerCase().contains(keyword.toLowerCase()))
-                .collect(Collectors.toList());
-    }
-
-    public List<Appointment> filterAppointmentsByDate(LocalDate fromDate, LocalDate toDate) {
-        return appointments.stream()
-                .filter(apt -> !fromDate.isAfter(apt.getDate()) && !toDate.isBefore(apt.getDate()))
-                .collect(Collectors.toList());
-    }
-
-    public List<Appointment> filterAppointmentsByMaster(String masterName) {
-        return appointments.stream()
-                .filter(apt -> apt.getMasterName().toLowerCase().contains(masterName.toLowerCase()))
-                .collect(Collectors.toList());
-    }
-
     public List<String> getFreeSlotsForMaster(Master master, String dateStr) {
         LocalDate date;
         try {
