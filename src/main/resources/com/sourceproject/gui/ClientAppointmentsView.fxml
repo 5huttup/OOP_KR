@@ -6,7 +6,7 @@
 <BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
             fx:controller="com.sourceproject.gui.ClientAppointmentsController"
-            prefWidth="550"
+            prefWidth="1150"
             prefHeight="400"
             style="-fx-background-color: #f4f4f4; -fx-padding: 20;">
 
@@ -18,15 +18,21 @@
 
     <center>
         <VBox spacing="10">
+            <!-- ПАНЕЛЬ ФИЛЬТРА -->
             <HBox spacing="10" alignment="CENTER_LEFT">
-                <TextField fx:id="searchField" promptText="Поиск по имени клиента, мастеру, услуге" prefWidth="300"/>
-                <DatePicker fx:id="fromDatePicker" promptText="С"/>
-                <Label text="по"/>
-                <DatePicker fx:id="toDatePicker" promptText="По"/>
-                <Button fx:id="searchBtn" text="🔍 Найти" minWidth="80"/>
-                <Button fx:id="clearBtn" text="Очистить" minWidth="80"/>
+                <Label text="Дата от:" />
+                <DatePicker fx:id="dateFrom" />
+                <Label text="Дата до:" />
+                <DatePicker fx:id="dateTo" />
+
+                <Label text="Услуга:" />
+                <ComboBox fx:id="serviceBox" prefWidth="150" />
+
+                <Button fx:id="applyFilterBtn" text="Фильтр" />
+                <Button fx:id="resetFilterBtn" text="Сброс" />
             </HBox>
-            <ListView fx:id="appointmentsList" prefHeight="300"/>
+            <!-- Список записей -->
+            <ListView fx:id="appointmentsList" prefHeight="280"/>
         </VBox>
     </center>
 

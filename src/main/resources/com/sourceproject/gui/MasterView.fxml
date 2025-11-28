@@ -27,7 +27,7 @@
 
     <bottom>
         <HBox alignment="CENTER" style="-fx-padding: 20;">
-            <Button fx:id="logoutBtn" text="Выход" minWidth="150"/>
+            <Button fx:id="logoutBtn" text="Выход"/>
         </HBox>
     </bottom>
 

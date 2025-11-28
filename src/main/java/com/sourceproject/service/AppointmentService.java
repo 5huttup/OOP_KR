@@ -34,6 +34,35 @@ public class AppointmentService implements Serializable {
         return appointments;
     }
 
+    public List<Appointment> filterAppointments(
+            User user,          // клиент (может быть null)
+            Master master,      // мастер (может быть null)
+            Service service,    // услуга (может быть null)
+            LocalDate dateFrom, // начало периода (может быть null)
+            LocalDate dateTo    // конец периода (может быть null)
+    ) {
+        return appointments.stream()
+                // фильтр по клиенту
+                .filter(a -> user == null || a.getUser().equals(user))
+                // фильтр по мастеру
+                .filter(a -> master == null || a.getMaster().equals(master))
+                // фильтр по услуге
+                .filter(a -> service == null || a.getService().equals(service))
+                // фильтр по дате "от"
+                .filter(a -> {
+                    if (dateFrom == null) return true;
+                    LocalDate d = a.getDateTime().toLocalDate();
+                    return !d.isBefore(dateFrom);
+                })
+                // фильтр по дате "до"
+                .filter(a -> {
+                    if (dateTo == null) return true;
+                    LocalDate d = a.getDateTime().toLocalDate();
+                    return !d.isAfter(dateTo);
+                })
+                .collect(Collectors.toList());
+    }
+
     public List<Appointment> findByUser(User user) {
         return appointments.stream()
                 .filter(a -> a.getUser().getId() == user.getId())

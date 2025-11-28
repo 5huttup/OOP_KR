@@ -82,6 +82,18 @@ public class UserService implements Serializable {
         return false;
     }
 
+    public User findByName(String name) {
+        if (name == null || name.isBlank()) {
+            return null;
+        }
+
+        return users.stream()
+                .filter(u -> u.getName() != null)
+                .filter(u -> u.getName().equalsIgnoreCase(name.trim()))
+                .findFirst()
+                .orElse(null);
+    }
+
     public void addExistingUser(User user) {
         users.add(user);
     }
@@ -95,13 +107,6 @@ public class UserService implements Serializable {
                 .filter(u -> u.getId() == id)
                 .findFirst()
                 .orElse(null);
-    }
-
-    public List<User> findByName(String namePart) {
-        String lower = namePart.toLowerCase();
-        return users.stream()
-                .filter(u -> u.getName().toLowerCase().contains(lower))
-                .collect(Collectors.toList());
     }
 
     public void save() {

@@ -20,6 +20,7 @@ public class AdminController {
     @FXML private Button assignBtn;
     @FXML private Button appointBtn;
     @FXML private Button logoutBtn;
+    @FXML private Button appointmentsFilterBtn;
 
     @FXML
     private void initialize() {
@@ -32,6 +33,9 @@ public class AdminController {
         assignBtn.setOnAction(e -> assignService());
         appointBtn.setOnAction(e -> showAppointments());
         logoutBtn.setOnAction(e -> logout());
+        appointmentsFilterBtn.setOnAction(e ->
+                open("/com/sourceproject/gui/AdminAppointmentsView.fxml", "Фильтр всех записей")
+        );
     }
 
     private void showUsers() {

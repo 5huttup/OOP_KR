@@ -19,8 +19,9 @@
     <Button fx:id="addServiceBtn" text="Добавить услугу" maxWidth="250"/>
     <Button fx:id="assignBtn" text="Назначить услугу мастеру" maxWidth="250"/>
     <Button fx:id="appointBtn" text="Все записи" maxWidth="250"/>
+    <Button fx:id="appointmentsFilterBtn" text="Фильтр записей" maxWidth="250"/>
 
-    <Button fx:id="logoutBtn" text="Выход" maxWidth="250"/>
+    <Button fx:id="logoutBtn" text="Выход"/>
 
 </VBox>
 

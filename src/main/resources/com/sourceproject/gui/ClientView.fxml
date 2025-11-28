@@ -16,7 +16,7 @@
     <Button text="Список услуг" fx:id="servicesBtn" maxWidth="200"/>
     <Button text="Записаться к мастеру" fx:id="bookBtn" maxWidth="200"/>
     <Button text="Мои записи" fx:id="myAppointmentsBtn" maxWidth="200"/>
-    <Button text="Выход" fx:id="logoutBtn" maxWidth="200"/>
+    <Button text="Выход" fx:id="logoutBtn"/>
 
 </VBox>
 
